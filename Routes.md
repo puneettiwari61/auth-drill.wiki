@@ -62,14 +62,14 @@ Type = GET
 -response body 
 `{todos: []}`
 
-## Get all todos
+## Create Todo
 - MENTOR authorization required
 Type = POST
 /api/v1/todos/create
 - request body 
 {title: "hey its a todo"}
 -response body 
-{title: "hey its a todo", completed: false, createdBy: "idkm32lkml32knml32km"}
+`{title: "hey its a todo", completed: false, createdBy: "idkm32lkml32knml32km"}`
 
 
 
